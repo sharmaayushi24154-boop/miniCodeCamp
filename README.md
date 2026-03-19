@@ -4,11 +4,6 @@
 
 A free online mini coding bootcamp
 
-## Demo
-
-Here's a quick demo of the app.
-
-[miniCodeCamp - A free online mini coding bootcamp ](https://www.youtube.com/watch?v=_NzqJY8Ynck)
 
 ## Run Locally
 
@@ -56,4 +51,4 @@ Start the app
 
 ## Author
 
-[GeekyChakri](https://www.github.com/GeekyChakri)
+[AYUSHI ](https://github.com/sharmaayushi24154-boop)
